@@ -1,4 +1,4 @@
-Below is a **clean, professional, GitHub-ready README.md** for your project:
+
 
 # 🚀 **Hybrid Neuro-Fuzzy Load Forecasting Model Optimized with Differential Evolution**
 
